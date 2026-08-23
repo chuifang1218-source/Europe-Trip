@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Europe 2026 · Grand Tour</title>
+<meta name="description" content="2026 年 9 月 4–22 日，法国、瑞士、意大利 19 天行程手册。巴黎 · 伯尔尼高地 · 采尔马特 · 米兰 · 威尼斯 · 佛罗伦萨 · 罗马。">
+<meta name="theme-color" content="#16211D">
+<meta property="og:title" content="Europe 2026 · Grand Tour">
+<meta property="og:description" content="法国 · 瑞士 · 意大利，2026 年 9 月 4–22 日。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&family=Noto+Serif+SC:wght@400;600&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#16211D; --bone:#F0EADD; --bone2:#F8F4EA; --card:#FCF9F2;
+  --brass:#A8874F; --brass-lt:#C9A96A;
+  --tx:#212A26; --tx2:#5A6259; --tx3:#8D8F85;
+  --hair:#DFD6C3; --hair2:#EBE4D5;
+  --fr:#8A3646; --ch:#3A6053; --it:#B08A47;
+  --ser:"Marcellus","Noto Serif SC",Georgia,serif;
+  --gar:"Cormorant Garamond","Noto Serif SC",Georgia,serif;
+  --sans:"Jost","Noto Sans SC",-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+  --sh:0 1px 2px rgba(33,42,38,.04), 0 16px 34px -24px rgba(33,42,38,.42);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:66px}
+body{-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bone);color:var(--tx);font-family:var(--sans);font-weight:300;
+  font-size:15px;line-height:1.72;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(circle at 1px 1px, rgba(168,135,79,.16) 1px, transparent 0);background-size:20px 20px}
+.wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;
+  padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+a{color:inherit}
+.sc{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.34em;text-transform:uppercase}
+
+/* ── COVER ── */
+.cover{position:relative;overflow:hidden;text-align:center;color:var(--bone);
+  padding:66px 0 54px;border-radius:0 0 30px 30px;
+  background:linear-gradient(158deg,#131E1A 0%,#1B2723 34%,#2C3B32 62%,#3E332A 100%)}
+.halo{position:absolute;right:-80px;top:-110px;width:330px;height:330px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 40% 45%, rgba(201,169,106,.42), rgba(201,169,106,.13) 48%, rgba(201,169,106,0) 70%)}
+.halo.b{left:-120px;right:auto;top:auto;bottom:-160px;width:300px;height:300px;
+  background:radial-gradient(circle at 55% 45%, rgba(138,54,70,.34), rgba(138,54,70,0) 68%)}
+.cover .frame{position:relative;border-top:1px solid rgba(201,169,106,.4);border-bottom:1px solid rgba(201,169,106,.4);padding:30px 0 26px}
+.cover .crest{color:var(--brass-lt);margin-bottom:20px;display:block}
+.cover h1{font-family:var(--ser);font-weight:400;margin:0;font-size:clamp(38px,9.5vw,70px);line-height:1.04;letter-spacing:.035em}
+.cover h1 em{font-family:var(--gar);font-style:italic;font-weight:400;color:var(--brass-lt);display:block;font-size:.6em;letter-spacing:.01em;margin-top:2px}
+.rule{width:64px;height:1px;background:var(--brass-lt);margin:22px auto;position:relative}
+.rule::after{content:"◆";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:7px;color:var(--brass-lt);background:#1B2723;padding:0 7px;line-height:1}
+.cover h2{font-family:var(--sans);font-weight:300;font-size:clamp(14px,3.4vw,17px);margin:0;letter-spacing:.32em;color:rgba(240,234,221,.78)}
+.when{font-family:var(--gar);font-size:17px;font-style:italic;color:rgba(240,234,221,.62);margin:6px 0 0}
+.facts{display:flex;justify-content:center;flex-wrap:wrap;margin:32px 0 0;position:relative}
+.facts div{padding:0 22px;border-right:1px solid rgba(201,169,106,.3)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:var(--gar);font-weight:400;font-size:33px;line-height:1;color:var(--brass-lt)}
+.facts .sc{color:rgba(240,234,221,.5);display:block;margin-top:3px;font-size:9px}
+.legs{margin:30px 0 0;position:relative;overflow-x:auto;scrollbar-width:none;white-space:nowrap;
+  font-family:var(--gar);font-size:16px;color:rgba(240,234,221,.82);letter-spacing:.03em}
+.legs::-webkit-scrollbar{display:none}
+.legs i{font-style:normal;color:var(--brass-lt);padding:0 10px}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:30;background:rgba(240,234,221,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
+.nav-in{display:flex;align-items:center;gap:6px;padding:11px 0;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.pill{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  border:1px solid var(--hair);background:var(--card);color:var(--tx2);padding:7px 14px;border-radius:100px;
+  cursor:pointer;white-space:nowrap;transition:.18s}
+.pill:hover{border-color:var(--brass);color:var(--tx)}
+.pill[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:var(--bone)}
+.pill.ghost{margin-left:auto;background:transparent;border-style:dashed}
+.pill:focus-visible{outline:1px solid var(--brass);outline-offset:3px}
+
+/* ── RAIL ── */
+.days{padding:38px 0 0;position:relative}
+.days::before{content:"";position:absolute;left:17px;top:16px;bottom:26px;width:2px;border-radius:2px;
+  background:linear-gradient(180deg,var(--fr) 0%,var(--fr) 23%,var(--ch) 31%,var(--ch) 49%,var(--it) 57%,var(--it) 100%);opacity:.3}
+
+/* ── CHAPTER ── */
+.seg{position:relative;margin:40px 0 16px;padding:16px 20px 16px 56px;border-radius:16px;overflow:hidden}
+.seg:first-child{margin-top:0}
+.seg::before{content:"";position:absolute;inset:0;z-index:0;opacity:.09;
+  background:linear-gradient(100deg,var(--accent) 0%,transparent 72%)}
+.seg::after{content:"◆";position:absolute;left:8px;top:26px;width:20px;height:20px;display:grid;place-items:center;
+  font-size:9px;color:var(--accent);background:var(--bone);border-radius:50%;z-index:2}
+.seg h3,.seg p{position:relative;z-index:1}
+.seg h3{font-family:var(--ser);font-weight:400;font-size:23px;margin:0;letter-spacing:.13em;color:var(--accent)}
+.seg p{margin:2px 0 0;font-size:12px;color:var(--tx3);letter-spacing:.09em}
+
+/* ── CARD ── */
+.day{position:relative;margin:0 0 9px 56px;background:var(--card);border:1px solid var(--hair2);
+  border-radius:16px;box-shadow:var(--sh);overflow:hidden;
+  transition:transform .26s cubic-bezier(.2,.7,.3,1),box-shadow .26s,border-color .2s,opacity .5s}
+.day.hide{display:none}
+.day::before{content:attr(data-num);position:absolute;left:-56px;top:15px;width:38px;height:38px;border-radius:50%;
+  background:var(--card);border:1px solid var(--accent);color:var(--accent);z-index:3;
+  font-family:var(--gar);font-size:16px;font-weight:600;display:grid;place-items:center;
+  box-shadow:0 0 0 4px var(--bone);transition:.26s}
+.day:hover{transform:translateX(2px);border-color:var(--brass)}
+.day.open{border-color:var(--accent);box-shadow:0 2px 4px rgba(33,42,38,.05),0 26px 50px -28px rgba(33,42,38,.5)}
+.day.open::before{background:var(--accent);color:var(--bone2);border-color:var(--accent)}
+.hd{display:grid;grid-template-columns:1fr auto 34px;align-items:center;gap:10px;width:100%;background:none;border:0;
+  padding:15px 15px 15px 18px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.hd:focus-visible{outline:1px solid var(--brass);outline-offset:-4px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.dt{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--tx3)}
+.city{font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--bone2);background:var(--accent);border-radius:100px;padding:3px 11px}
+.hd h4{font-family:"Noto Serif SC",var(--ser);font-weight:600;font-size:17.5px;margin:0;line-height:1.45;letter-spacing:.015em}
+.meta{font-size:12px;color:var(--tx3);margin:4px 0 0;letter-spacing:.03em}
+.numin{display:none}
+.seal{font-family:var(--gar);font-style:italic;font-size:15px;color:var(--tx3);white-space:nowrap}
+.chev{width:34px;height:34px;border-radius:50%;border:1px solid var(--hair);display:grid;place-items:center;transition:.22s}
+.hd:hover .chev,.day.open .chev{border-color:var(--accent);background:var(--accent)}
+.chev::before{content:"";width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;
+  border-top:7px solid var(--tx3);transition:transform .32s cubic-bezier(.2,.7,.3,1),border-top-color .22s}
+.hd:hover .chev::before,.day.open .chev::before{border-top-color:var(--bone2)}
+.day.open .chev::before{transform:rotate(180deg)}
+
+/* ── PANEL ── */
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.3,1)}
+.day.open .panel{grid-template-rows:1fr}
+.panel>div{overflow:hidden}
+.pad{padding:0 18px 20px;border-top:1px solid var(--hair2)}
+.lede{font-family:var(--gar);font-size:18px;font-style:italic;line-height:1.62;margin:14px 0 16px;color:var(--tx2);max-width:54ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:0;list-style:none}
+.chips li{font-size:11.5px;color:var(--tx2);background:var(--bone2);border:1px solid var(--hair2);border-radius:100px;padding:3px 11px}
+.chips li b{color:var(--tx);font-weight:400}
+
+/* inner timeline with dots */
+.tl{list-style:none;margin:0;padding:0 0 0 18px;position:relative}
+.tl::before{content:"";position:absolute;left:3px;top:12px;bottom:12px;width:1px;background:var(--hair)}
+.tl li{position:relative;display:grid;grid-template-columns:92px 1fr auto;gap:13px;align-items:baseline;padding:9px 0}
+.tl li::before{content:"";position:absolute;left:-18px;top:16px;width:7px;height:7px;border-radius:50%;
+  background:var(--card);border:1.5px solid var(--accent)}
+.tl li+li{border-top:1px solid var(--hair2)}
+.tl time{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.1em;color:var(--accent);white-space:nowrap}
+.what{min-width:0}
+.what b{font-weight:400;font-size:14.5px}
+.what span{display:block;color:var(--tx3);font-size:12.5px;line-height:1.6;margin-top:1px}
+.tag{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.08em;color:var(--tx3);white-space:nowrap}
+a.ml{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(0,0,0,.22);transition:.16s}
+a.ml::after{content:"↗";font-size:.7em;margin-left:2px;color:var(--accent);opacity:.5;transition:opacity .16s}
+a.ml:hover{color:var(--accent);border-bottom-color:var(--accent);border-bottom-style:solid}
+a.ml:hover::after{opacity:1}
+a.ml:focus-visible{outline:1px solid var(--brass);outline-offset:2px}
+.hint{font-family:var(--gar);font-style:italic;font-size:15px;color:var(--tx3);margin:0 0 22px;text-align:center}
+.bk{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-family:var(--sans);font-weight:400;
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+  border:1px solid var(--accent);border-radius:100px;padding:7px 15px;text-decoration:none;transition:.18s}
+.bk:hover{background:var(--accent);color:var(--bone2)}
+.bk:focus-visible{outline:1px solid var(--brass);outline-offset:3px}
+.addr{font-size:12.5px;color:var(--tx3);margin:0 0 10px;padding-bottom:9px;border-bottom:1px dotted var(--hair)}
+.addr b{font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--tx3);margin-right:8px}
+
+/* ── 餐厅 / 购物 ── */
+.blk{margin:56px 0 0;padding:34px 0 0;position:relative}
+#shopBlk{padding-bottom:70px}
+.blk::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--brass),transparent)}
+.blk>h3{font-family:var(--ser);font-weight:400;font-size:25px;margin:0;letter-spacing:.12em;text-align:center}
+.blk>.sub{font-family:var(--gar);font-style:italic;font-size:16.5px;color:var(--tx3);margin:2px 0 26px;text-align:center}
+.cty{margin:0 0 12px}
+.cty>h4{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--bone2);background:var(--accent);display:inline-block;border-radius:100px;padding:4px 14px;margin:0 0 10px}
+.ec{background:var(--card);border:1px solid var(--hair2);border-radius:16px;box-shadow:var(--sh);
+  overflow:hidden;margin-bottom:9px;transition:border-color .2s,box-shadow .26s}
+.ec.open{border-color:var(--accent);box-shadow:0 2px 4px rgba(33,42,38,.05),0 26px 50px -28px rgba(33,42,38,.5)}
+.ehd{display:grid;grid-template-columns:1fr 34px;align-items:center;gap:10px;width:100%;background:none;border:0;
+  padding:14px 15px 14px 18px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.ehd:focus-visible{outline:1px solid var(--brass);outline-offset:-4px}
+.ehd h4{font-family:"Noto Serif SC",var(--ser);font-weight:600;font-size:17.5px;margin:0;line-height:1.4}
+.ehd .emeta{font-size:12px;color:var(--tx3);margin:4px 0 0;letter-spacing:.03em}
+.ehd:hover .chev,.ec.open .chev{border-color:var(--accent);background:var(--accent)}
+.ehd:hover .chev::before,.ec.open .chev::before{border-top-color:var(--bone2)}
+.ec.open .chev::before{transform:rotate(180deg)}
+.epanel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.2,.7,.3,1)}
+.ec.open .epanel{grid-template-rows:1fr}
+.epanel>div{overflow:hidden}
+.epad{border-top:1px solid var(--hair2);padding-bottom:8px}
+.grp{display:flex;align-items:center;gap:10px;margin:15px 18px 2px;
+  font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+.grp::after{content:"";flex:1;height:1px;background:var(--hair2)}
+.eat{margin:0;padding:0}
+.eat li{list-style:none;display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:11px 18px;align-items:baseline}
+.eat li+li{border-top:1px solid var(--hair2)}
+.eat .nm{font-family:"Noto Serif SC",var(--ser);font-weight:600;font-size:15.5px}
+.eat .pr{font-family:var(--gar);font-size:15px;color:var(--accent);white-space:nowrap}
+.eat .ds{grid-column:1/-1;font-size:13px;color:var(--tx2);line-height:1.65;margin-top:1px}
+.shop{background:var(--card);border:1px solid var(--hair2);border-radius:16px;box-shadow:var(--sh);padding:15px 18px}
+.shop ul{margin:0;padding:0;list-style:none;font-size:13.5px;color:var(--tx2)}
+.shop li{margin-bottom:10px;line-height:1.68;padding-left:15px;position:relative}
+.shop li:last-child{margin-bottom:0}
+.shop li::before{content:"◆";position:absolute;left:0;top:0;font-size:6px;color:var(--accent);line-height:2.9}
+.shop li b{color:var(--tx);font-weight:400;font-family:"Noto Serif SC",var(--ser)}
+.hint b{font-style:normal;font-size:7px;color:var(--brass);vertical-align:middle;margin-right:7px;font-weight:400}
+@media print{a.ml{border-bottom:0}a.ml::after{display:none}.hint{display:none}}
+
+/* ── TABS ── */
+.tabs{margin-top:20px}
+.tabbar{display:flex;flex-wrap:wrap;gap:6px}
+.tab{display:inline-flex;align-items:center;gap:7px;font-family:var(--sans);font-weight:400;font-size:11px;
+  letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--hair);background:var(--bone2);
+  color:var(--tx3);padding:6px 13px;border-radius:100px;cursor:pointer;transition:.18s}
+.tab svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.tab:hover{color:var(--tx2);border-color:var(--brass)}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--bone2)}
+.tab:focus-visible{outline:1px solid var(--brass);outline-offset:3px}
+.tabpanel{display:none;margin-top:12px;font-size:13.5px;color:var(--tx2);background:var(--bone2);
+  border:1px solid var(--hair2);border-radius:14px;padding:14px 16px;max-width:62ch}
+.tabpanel.on{display:block}
+.tabpanel p{margin:0 0 8px}.tabpanel p:last-child{margin:0}
+.k{font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--tx3);margin-right:8px}
+.tabpanel a{color:var(--accent)}
+.path{font-family:var(--gar);font-size:15.5px;line-height:1.95;word-break:break-word}
+.path i{font-style:normal;color:var(--tx3)}
+
+/* ── FOOD ── */
+.food{margin:58px 0 0;padding:34px 0 76px;text-align:center;position:relative}
+.food::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--brass),transparent)}
+.food h3{font-family:var(--ser);font-weight:400;font-size:25px;margin:0;letter-spacing:.12em}
+.food .sub{font-family:var(--gar);font-style:italic;font-size:16.5px;color:var(--tx3);margin:2px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(218px,1fr));gap:12px;text-align:left}
+.fc{background:var(--card);border:1px solid var(--hair2);border-radius:16px;padding:17px 19px;box-shadow:var(--sh);
+  opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.7,.3,1)}
+.fc.in{opacity:1;transform:none}
+.fc h5{font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;
+  margin:0 0 12px;color:var(--bone2);background:var(--accent);display:inline-block;border-radius:100px;padding:3px 12px}
+.fc ul{margin:0;padding:0;list-style:none;font-size:13px;color:var(--tx2)}
+.fc li{margin-bottom:9px;line-height:1.6;padding-left:14px;position:relative}
+.fc li::before{content:"◆";position:absolute;left:0;top:0;font-size:6px;color:var(--accent);line-height:2.6}
+.fc li b{color:var(--tx);font-weight:400}
+.disc{max-width:60ch;margin:0 auto 34px;padding:20px 22px;border:1px solid var(--hair);border-radius:16px;
+  background:var(--bone2);text-align:left}
+.disc h6{font-family:var(--sans);font-weight:400;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--brass);margin:0 0 10px}
+.disc p{font-size:12.5px;line-height:1.7;color:var(--tx3);margin:0 0 9px}
+.disc p:last-child{margin:0}
+.disc b{color:var(--tx2);font-weight:400}
+@media (max-width:680px){.disc{padding:17px 16px;margin-bottom:28px}.disc p{font-size:12px}}
+@media print{.disc{border:1px solid #ddd;background:none;break-inside:avoid}}
+footer{padding:0 0 64px;font-family:var(--gar);font-style:italic;font-size:17px;color:var(--tx3);text-align:center}
+footer::before{content:"◆";display:block;font-size:8px;color:var(--brass);font-style:normal;margin-bottom:10px}
+
+/* reveal */
+.day{opacity:0;transform:translateY(8px)}
+.day.in{opacity:1;transform:none}
+.day.in:hover{transform:translateX(2px)}
+
+/* ══ MOBILE ══ 卡片贴边，轨道收进卡片里 */
+@media (max-width:680px){
+  .wrap{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+
+  /* 封面收紧 */
+  .cover{padding:44px 0 38px;border-radius:0 0 22px 22px}
+  .cover .frame{padding:24px 0 21px}
+  .cover .crest{margin-bottom:16px;font-size:9px;letter-spacing:.3em}
+  .rule{margin:18px auto}
+  .facts{margin-top:26px}
+  .facts div{padding:0 13px}
+  .facts b{font-size:28px}
+  .legs{font-size:15px;margin-top:24px}
+
+  /* 导航 */
+  .nav-in{gap:5px;padding:9px 0}
+  .pill{padding:6px 11px;font-size:10px;letter-spacing:.13em}
+  .hint{font-size:13.5px;margin-bottom:16px}
+
+  /* 外挂的轨道与徽章收起来，日期改成卡内小圆章 */
+  .days{padding-top:28px}
+  .days::before{display:none}
+  .day{margin-left:0;border-radius:14px;margin-bottom:8px}
+  .day::before{display:none}
+  .numin{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;flex:none;
+    border:1px solid var(--accent);color:var(--accent);font-family:var(--gar);font-size:13px;font-weight:600;
+    line-height:1;transition:.22s}
+  .day.open .numin{background:var(--accent);color:var(--bone2)}
+  .seg{padding:13px 15px;margin:30px 0 12px;border-radius:14px}
+  .seg::after{display:none}
+  .seg h3{font-size:20px}
+
+  /* 卡片内距收紧，正文放大 */
+  .hd{padding:13px 11px 13px 13px;gap:8px}
+  .hd h4{font-size:16px;line-height:1.5}
+  .top{gap:8px;margin-bottom:5px}
+  .city{padding:3px 9px;font-size:9px;letter-spacing:.14em}
+  .seal{display:none}
+  .chev{width:32px;height:32px}
+  .pad{padding:0 13px 16px}
+  .lede{font-size:16.5px;margin:12px 0 14px;max-width:none}
+  .chips{gap:5px;margin-bottom:14px}
+  .chips li{font-size:11px;padding:3px 9px}
+
+  /* 时间轴：细线与圆点靠边，尽量把宽度留给文字 */
+  .tl{padding-left:13px}
+  .tl::before{left:2px}
+  .tl li{grid-template-columns:1fr auto;gap:2px 9px;padding:9px 0}
+  .tl li::before{left:-13px;top:15px;width:6px;height:6px;border-width:1.5px}
+  .tl time{grid-column:1/-1;font-size:10px;letter-spacing:.09em}
+  .what b{font-size:15px;line-height:1.5}
+  .what span{font-size:12.5px}
+  .tag{font-size:10px}
+
+  /* 分页 */
+  .tabs{margin-top:16px}
+  .tabbar{gap:5px}
+  .tab{padding:6px 11px;font-size:10.5px;letter-spacing:.1em;gap:6px}
+  .tab svg{width:13px;height:13px}
+  .tabpanel{padding:12px 13px;border-radius:12px;font-size:13.5px;max-width:none}
+  .path{font-size:15px;line-height:1.9}
+
+  /* 餐厅 / 购物 / 甜点 */
+  .blk{margin-top:44px;padding-top:28px}
+  .eat li{padding:11px 14px;gap:3px 10px}
+  .eat .nm{font-size:15px}
+  .ehd{padding:13px 11px 13px 14px}
+  .ehd h4{font-size:16px}
+  .grp{margin:14px 14px 2px}
+  .shop{padding:14px 15px}
+  .bk{font-size:10.5px;padding:7px 13px}
+  .food{margin-top:44px;padding:28px 0 60px}
+  .grid{grid-template-columns:1fr;gap:9px}
+  .fc{border-radius:14px;padding:15px 16px}
+}
+
+/* ══ 小屏再收一点 ══ */
+@media (max-width:380px){
+  .wrap{padding-left:max(9px,env(safe-area-inset-left));padding-right:max(9px,env(safe-area-inset-right))}
+  .hd{padding:12px 9px 12px 11px}
+  .pad{padding:0 11px 15px}
+  .hd h4{font-size:15.5px}
+  .facts div{padding:0 10px}
+  .facts b{font-size:25px}
+}
+
+/* ══ 触控回馈 ══ */
+@media (hover:none){
+  .day:hover{transform:none;border-color:var(--hair2)}
+  .day.in:hover{transform:none}
+  .hd:hover .chev{border-color:var(--hair);background:none}
+  .hd:hover .chev::before{border-top-color:var(--tx3)}
+  .day.open .chev{border-color:var(--accent);background:var(--accent)}
+  .day.open .chev::before{border-top-color:var(--bone2)}
+  .hd:active{background:rgba(168,135,79,.07)}
+  a.ml{border-bottom-color:var(--accent)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.day,.fc{opacity:1!important;transform:none!important}}
+@media print{
+  body{background:#fff}body::before,.halo,.nav,.chev{display:none}
+  .cover{background:#fff;color:#000;border-radius:0}
+  .cover h1 em,.facts b,.legs i,.rule::after{color:#666}
+  .rule::after{background:#fff}
+  .days::before,.day::before,.seg::after{display:none}
+  .day{margin-left:0;box-shadow:none;border:1px solid #ddd;opacity:1!important;transform:none!important;break-inside:avoid}
+  .seg{padding-left:0}.seg::before{display:none}
+  .panel{grid-template-rows:1fr!important}
+  .tabbar{display:none}
+  .tabpanel{display:block!important;background:none;border:0;border-top:1px dotted #ccc;border-radius:0;padding:8px 0}
+  .fc{opacity:1!important;transform:none!important;box-shadow:none}
+  .epanel{grid-template-rows:1fr!important}
+  .ec{break-inside:avoid;box-shadow:none;border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="halo"></div><div class="halo b"></div>
+  <div class="wrap">
+    <span class="sc crest">Grand Tour · 2026</span>
+    <div class="frame">
+      <h1>EUROPE<em>19 days</em></h1>
+      <div class="rule"></div>
+      <h2>法国 · 瑞士 · 意大利</h2>
+      <p class="when">4 September — 22 September, 2026</p>
+    </div>
+    <div class="facts">
+      <div><b>19</b><span class="sc">Days</span></div>
+      <div><b>03</b><span class="sc">Countries</span></div>
+      <div><b>07</b><span class="sc">Cities</span></div>
+      <div><b>04</b><span class="sc">Driving</span></div>
+    </div>
+    <div class="legs">Paris<i>·</i>Bernese Oberland<i>·</i>Zermatt<i>·</i>Milan<i>·</i>Venice<i>·</i>Florence<i>·</i>Rome</div>
+  </div>
+</header>
+
+<div class="nav"><div class="wrap nav-in">
+  <button class="pill" data-filter="all" aria-pressed="true">全部 19 天</button>
+  <button class="pill" data-filter="fr" aria-pressed="false">France</button>
+  <button class="pill" data-filter="ch" aria-pressed="false">Switzerland</button>
+  <button class="pill" data-filter="it" aria-pressed="false">Italy</button>
+  <button class="pill ghost" id="toggleAll" aria-pressed="false">展开全部</button>
+</div></div>
+
+<main class="wrap">
+  <p class="hint"><b>◆</b>景点与餐厅名字都能点，直接开 Google 地图</p>
+  <section class="days" id="days"></section>
+  <section class="blk" id="eatBlk">
+    <h3>WHERE TO EAT</h3>
+    <p class="sub">主食与甜点，点城市展开</p>
+    <div id="eat"></div>
+  </section>
+
+  <section class="blk" id="shopBlk">
+    <h3>SHOPPING LIST</h3>
+    <p class="sub">每个城市买什么最对</p>
+    <div id="shop"></div>
+  </section>
+
+
+</main>
+<section class="wrap">
+  <div class="disc">
+    <h6>Disclaimer</h6>
+    <p>This is a <b>personal travel plan</b>, put together for our own trip and shared for convenience only. It is not a published guide and carries no endorsement of any venue, operator or service listed.</p>
+    <p>Opening hours, ticket prices, train times, walking distances and restaurant details were accurate only at the time of writing and <b>change frequently</b>. None of it has been independently verified, and errors are likely.</p>
+    <p>Please <b>confirm everything on the official website</b> of each attraction, railway, museum and restaurant before you book, pay or travel. Map links open a Google Maps search and may not always resolve to the correct location.</p>
+    <p>Use at your own risk. We accept no responsibility for missed bookings, closures, price differences or any loss arising from the information on this page.</p>
+  </div>
+</section>
+
+<footer>Bon voyage</footer>
+
+<script>
+const T={fr:'#8A3646',ch:'#3A6053',it:'#B08A47'};
+const SEGMENTS=[
+ {id:'fr',title:'France',sub:'Day 1 – 5 · 巴黎'},
+ {id:'ch',title:'Switzerland',sub:'Day 6 – 10 · 伯尔尼高地 · 采尔马特'},
+ {id:'it',title:'Italy',sub:'Day 11 – 19 · 米兰 · 威尼斯 · 佛罗伦萨 · 罗马'}
+];
+
+const DAYS=[
+{n:1,r:'fr',date:'Fri 4 Sep',city:'Paris 巴黎',title:'落地，慢慢开始',
+ stay:'Hôtel Sanso by HappyCulture',addr:'15 Rue de Tolbiac, 13th arr., 75013 Paris, France',
+ lede:'长途飞行日。出关、进城、吃点简单的，把时差交给今晚的睡眠。',
+ chips:['住 <b>Hôtel Sanso by HappyCulture</b>','✈ 机场进城约 1h15m','节奏 <b>轻松</b>'],
+ tl:[{t:'13:35–21:15',a:'新加坡 T3 → 巴黎 CDG T1',n:'飞行约 14 小时',g:'✈ 14h'},
+     {t:'晚上',a:'前往酒店',n:'入住、附近简餐、早点休息',g:'公共交通'}],
+ path:'CDG VAL <i>→</i> RER <i>→</i> Metro <i>· 约 €14 · 机场进城约 1 小时 15 分</i>',
+ note:'<p><span class="k">末班参考</span>CDG VAL 01:00–04:00 · RER 05:30–01:20 · Metro 05:30–02:15（周五）</p><p><span class="k">补给</span>最近超市 Monoprix，280m</p>'},
+
+{n:2,r:'fr',date:'Sat 5 Sep',city:'Paris 巴黎',title:'圣母院 · 奥赛 · 歌剧院',
+ stay:'Hôtel Sanso by HappyCulture',addr:'15 Rue de Tolbiac, 13th arr., 75013 Paris, France',
+ lede:'从西岱岛的两座教堂开始，穿过拉丁区，下午泡在奥赛的印象派里，收在歌剧院和百货天台。',
+ chips:['住 <b>Hôtel Sanso</b>','🚇 RER + 地铁 + 步行','节奏 <b>充实</b>'],
+ tl:[{t:'09:00–10:00',a:'巴黎圣母院 Notre-Dame',n:'1163 年动工的哥特主教座堂，火灾修复后重开',g:'免费｜钟楼 €16'},
+     {t:'11:00–12:30',a:'Sainte-Chapelle 圣礼拜堂',n:'13 世纪皇家礼拜堂，十五面彩窗几乎占满整墙',g:'€22 预约'},
+     {t:'12:30–14:30',a:'拉丁区 Latin Quarter',n:'索邦大学一带，老书店与窄巷，City Walk',g:'免费'},
+     {t:'15:00–17:00',a:'Musée d\'Orsay 奥赛博物馆',n:'旧火车站改建，印象派收藏世界第一：莫奈、梵高、雷诺阿',g:''},
+     {t:'17:30–18:00',a:'Palais Garnier 巴黎歌剧院',n:'加尼叶的镀金大厅与那道著名的大楼梯',g:''},
+     {t:'18:00–19:00',a:'老佛爷 / 春天百货',n:'新艺术玻璃穹顶，天台免费看巴黎屋顶',g:'免费'},
+     {t:'19:00',a:'晚餐',n:'',g:''}],
+ path:'酒店 <i>(M) 25min</i> 巴黎圣母院 <i>450m</i> 圣礼拜堂 <i>150m</i> Marché aux Fleurs 花卉市场 <i>550m</i> Place Dauphine <i>850m</i> 拉丁区 <i>(M) 10min</i> 奥赛博物馆 <i>(M) 18min</i> 巴黎歌剧院 <i>190m</i> 老佛爷 <i>(M) 26min</i> 酒店',
+ food:'<p><span class="k">早</span>Carré Pain de Mie（法式吐司，酒店附近）</p><p><span class="k">午</span>Combo Restaurant（平价）/ Brasserie des Prés / Le Bistrot des Campagnes（拉丁区）</p>'},
+
+{n:3,r:'fr',date:'Sun 6 Sep',city:'Paris 巴黎',title:'卢浮宫到凯旋门',
+ stay:'Hôtel Sanso by HappyCulture',addr:'15 Rue de Tolbiac, 13th arr., 75013 Paris, France',
+ lede:'半天美术馆，半天一条直线：杜乐丽、协和、香榭丽舍，走到凯旋门刚好天黑。',
+ chips:['住 <b>Hôtel Sanso</b>','🚇 地铁 + 步行','节奏 <b>充实</b>'],
+ tl:[{t:'10:00–14:00',a:'卢浮宫 Le Louvre',n:'从王宫变成的博物馆，走 Denon 翼重点线，控制 3–4 小时',g:'€32 预约'},
+     {t:'14:00–15:30',a:'杜乐丽花园 + 午餐',n:'卢浮宫与协和之间的皇家花园，绿椅子随便坐',g:'免费'},
+     {t:'15:30–16:30',a:'海军府 Hôtel de la Marine',n:'18 世纪王室家具库，接待厅与玛丽王后套房都在',g:'€17'},
+     {t:'16:30–17:00',a:'协和广场 Place de la Concorde',n:'方尖碑与断头台旧址，《穿普拉达的女王》同款机位',g:'免费'},
+     {t:'17:00–18:00',a:'香榭丽舍 Champs-Élysées',n:'从协和一路直通凯旋门',g:'免费'},
+     {t:'18:00–19:30',a:'凯旋门 Arc de Triomphe',n:'拿破仑的战功拱门，顶上看十二条放射大道',g:'€22'},
+     {t:'晚上',a:'晚餐 + 散步',n:'',g:'步行'}],
+ path:'酒店 <i>(M) 18min</i> 卢浮宫 <i>800m</i> 杜乐丽花园 <i>400m</i> 协和广场 / 海军府 <i>1.2km</i> 香榭丽舍大道 <i>260m</i> 凯旋门',
+ note:'<p>周日的卢浮宫比平日拥挤，10:00 的预约时段尽量准时进，先走 Denon 翼把重点看掉。</p><p>凯旋门要走地下通道过马路，别直接横越圆环。</p>',
+ food:'<p><span class="k">早</span>Œufs au plat bio（火腿或培根）</p><p><span class="k">午</span>Le Florentin / Bistrot Victoires（卢浮宫）· L\'Alsace（香榭丽舍）</p><p><span class="k">晚</span>La Maison de Verlaine</p>'},
+
+{n:4,r:'fr',date:'Mon 7 Sep',city:'Paris 巴黎',title:'蒙马特高地与铁塔黄昏',
+ stay:'Hôtel Sanso by HappyCulture',addr:'15 Rue de Tolbiac, 13th arr., 75013 Paris, France',
+ lede:'上午挑一间博物馆，中午上蒙马特，傍晚一路追着光走到铁塔和夏乐宫。',
+ chips:['住 <b>Hôtel Sanso</b>','🚇 地铁 + 巴士 + 步行','节奏 <b>充实</b>'],
+ tl:[{t:'09:00–11:30',a:'吉美 / 先贤祠 / 橘园 / 荣军院',n:'四选一：亚洲艺术 / 名人长眠地 / 莫奈睡莲厅 / 拿破仑墓',g:'通票免费'},
+     {t:'11:30–13:30',a:'蒙马特高地 Montmartre',n:'画家村、小葡萄园与石阶坡道',g:'免费'},
+     {t:'13:30–15:00',a:'午餐',n:'',g:''},
+     {t:'15:00–16:00',a:'圣心堂 Sacré-Cœur',n:'白色宗座圣殿，登穹顶看全巴黎',g:'穹顶 €8'},
+     {t:'16:30–17:30',a:'埃菲尔铁塔 + 战神广场',n:'1889 年世博的铁塔，草坪上躺着看最舒服',g:'外观免费'},
+     {t:'17:30–18:30',a:'Trocadéro 夏乐宫',n:'那扇正对铁塔的窗，经典俯瞰视角',g:'€8–9'},
+     {t:'18:30–19:30',a:'塞纳河散步 / 游船',n:'日落后整条河的灯会亮起来',g:'约 €20'},
+     {t:'19:00',a:'晚餐',n:'',g:''}],
+ path:'蒙马特 & 圣心堂 <i>(B) 43min</i> 埃菲尔铁塔 <i>450m</i> 塞纳河 <i>(M) 31min</i> 酒店',
+ note:'<p><span class="k">铁塔机位</span>Le Recrutement（街角咖啡馆，自带法式电影感）· 建筑与遗产之地 · 铁塔对面河岸</p><p><span class="k"></span>Pont de Bir-Hakeim（《盗梦空间》同框）· 战神广场（坐草坪上看）</p><p><span class="k"></span>Place du Trocadéro & Gardens（经典俯瞰）· L\'Howea（街角网红花店，花与铁塔同框）</p><p><span class="k">游船</span>班次跟着日落走，出发前确认最后登船时间。</p>',
+ food:'<p><span class="k">早</span>超市解决</p><p><span class="k">午</span>Ecru Kitchen（蒙马特）</p><p><span class="k">晚</span>Les Cocottes / Paris Follie\'s（铁塔区）</p>'},
+
+{n:5,r:'fr',date:'Tue 8 Sep',city:'Paris → Spiez',title:'一整天在铁轨上',
+ stay:'Spiez Airbnb',addr:'34 Stutzstrasse, Spiez, BE 3702, Switzerland',
+ lede:'巴黎出发穿过巴塞尔进阿尔卑斯，下午取车，晚上就在图恩湖边煮饭吃。',
+ chips:['住 <b>Spiez Airbnb</b>','🚆 火车约 6h + 🚗 26min','节奏 <b>轻松</b>'],
+ tl:[{t:'上午',a:'巴黎 → Basel → Interlaken',n:'尽量买联程票',g:'约 6h'},
+     {t:'下午',a:'Interlaken 取车',n:'Hotel Metropole 取车点，预留验车时间',g:'14:00'},
+     {t:'傍晚',a:'前往 Spiez 入住',n:'',g:'约 26min'},
+     {t:'晚上',a:'图恩湖 Lake Thun 湖边',n:'湖水是矿物质冲出来的蓝绿色，散步与晚餐',g:'免费'}],
+ path:'Bibliothèque F. Mitterrand <i>(M14)</i> Gare de Lyon <i>(TGV Lyria 9211)</i> Basel SBB <i>(DB ICE 279)</i> Interlaken West <i>步行 900m</i> 市中心',
+ book:'<p><span class="k">取车</span>Hauptstrasse 4, 3800 Matten bei Interlaken · 取车时间 14:00</p><p><span class="k">车票</span>Lyria €79（SNCF Connect App / 官网）· Basel–Interlaken West €35（半价卡）</p><p><span class="k">合计</span>交通约 €116.55</p>',
+ food:'<p><span class="k">早</span>酒店泡面</p><p><span class="k">晚</span>Airbnb 自己煮</p>'},
+
+{n:6,r:'ch',date:'Wed 9 Sep',city:'Grindelwald First',title:'悬空步道与滑车下山',
+ stay:'Spiez Airbnb',addr:'34 Stutzstrasse, Spiez, BE 3702, Switzerland',
+ lede:'上山走 Cliff Walk，健行到 Bachalpsee 看倒影，下午一路 Mountain Cart 冲回山谷。',
+ chips:['住 <b>Spiez Airbnb</b>','🚗 自驾约 40min','节奏 <b>充实</b>'],
+ tl:[{t:'08:00',a:'Spiez → Grindelwald',n:'停 Firstbahn 停车场',g:'约 40min'},
+     {t:'09:00–09:30',a:'缆车上 First',n:'三段缆车经 Bort、Schreckfeld 上到 2166m',g:'往返约 CHF76'},
+     {t:'09:30–10:00',a:'First Cliff Walk',n:'贴着崖壁的悬空钢构步道，尽头是伸出去的观景台',g:'免费'},
+     {t:'10:00–12:00',a:'Bachalpsee 往返',n:'高山湖，无风时映得出 Schreckhorn；单程约 50 分钟',g:'免费'},
+     {t:'13:00–15:00',a:'Mountain Cart 下山',n:'三轮滑车，Schreckfeld → Bort 一路刹车下坡',g:'约 CHF25'},
+     {t:'15:30–17:00',a:'Grindelwald 小镇',n:'咖啡、购物',g:'免费'}],
+ book:'<p><span class="k">缆车</span>First 往返约 CHF76，半价卡 5 折（SBB App 亦可购）</p><p><span class="k">Cliff Walk</span>上山后免费设施</p><p><span class="k">Cart</span>原价约 CHF25，现场可能微调</p><p><a class="bk" href="https://www.jungfrau.ch/en-gb/grindelwaldfirst/" target="_blank" rel="noopener">Firstbahn 官网订票 ↗</a></p>',
+ note:'<p>天气敏感日：出发前先看山顶 webcam。</p><p>Mountain Cart 遇天气会停运，准备好纯缆车下山的备案。</p>',
+ food:'<p><span class="k">午</span>Ristorante Pizzeria Da Salvi（Grindelwald）</p>'},
+
+{n:7,r:'ch',date:'Thu 10 Sep',city:'Lauterbrunnen / Wengen',title:'走一段最好走的全景路',
+ stay:'Spiez Airbnb',addr:'34 Stutzstrasse, Spiez, BE 3702, Switzerland',
+ lede:'瀑布山谷进场，齿轨上文根，缆车到 Männlichen，再沿平缓的山脊走去小夏戴克。',
+ chips:['住 <b>Spiez Airbnb</b>','🚗 50min + 🚡 缆车','节奏 <b>充实</b>'],
+ tl:[{t:'08:00–09:00',a:'Spiez → Lauterbrunnen',n:'停 Lauterbrunnen Bahnhof P+R',g:'约 50min'},
+     {t:'09:00–10:00',a:'Lauterbrunnen 山谷',n:'施陶巴赫瀑布近 300m 落差，风大时水会被吹散成雾',g:'免费'},
+     {t:'10:15–10:30',a:'Lauterbrunnen → Wengen',n:'齿轨火车爬坡上山',g:'CHF 7.20'},
+     {t:'10:30–12:00',a:'Wengen 主街 + 午餐',n:'无车小镇，整条街正对少女峰',g:''},
+     {t:'12:15–12:30',a:'Wengen → Männlichen',n:'全景缆车直上 2225m 山脊',g:'约 CHF31'},
+     {t:'12:30–13:00',a:'Royal Walk（可选）',n:'1km 缓坡走到山头最高点',g:''},
+     {t:'13:00–15:00',a:'健行 Männlichen → Kleine Scheidegg',n:'4.5km 缓下坡，全程正对艾格北壁',g:'免费'},
+     {t:'15:00–16:00',a:'Kleine Scheidegg 休息',n:'少女峰铁路的换乘站，咖啡配三峰全景',g:''},
+     {t:'16:00–17:00',a:'Kleine Scheidegg → Lauterbrunnen',n:'也可选择在文根下车',g:'CHF 46'},
+     {t:'18:00',a:'返回 Spiez',n:'',g:'约 40min'}],
+ book:'<p><span class="k">车票</span>Lauterbrunnen–Wengen CHF7.20 · Wengen–Männlichen 缆车约 CHF31 单程（半价卡 5 折）· Kleine Scheidegg–Lauterbrunnen CHF46</p><p><span class="k">免费</span>瀑布与小镇步道</p>',
+ note:'<p>想早点健行，就把 Lauterbrunnen 挪到健行之后再逛。</p><p>10:00 左右起步，光线最好。</p>',
+ food:'<p><span class="k">午</span>Mira\'s Steakhouse / Restaurant Caprice（Wengen）· Restaurant Oberland（Lauterbrunnen）</p>'},
+
+{n:8,r:'ch',date:'Fri 11 Sep',city:'Brienz / Iseltwald / Lungern',title:'湖区自驾日',
+ stay:'Spiez Airbnb',addr:'34 Stutzstrasse, Spiez, BE 3702, Switzerland',
+ lede:'一天四个湖边停留：瀑布、剧里的码头、木雕小镇，最后在 Lungern 收尾。',
+ chips:['住 <b>Spiez Airbnb</b>','🚗 全日自驾','节奏 <b>充实</b>'],
+ tl:[{t:'08:30–10:00',a:'Giessbach Falls',n:'十四级瀑布层层落下，旁边是百年老饭店',g:'约 10min 车程'},
+     {t:'10:20–11:30',a:'Iseltwald 布里恩茨湖',n:'湖边小村，那座木码头是《爱的迫降》拍摄地',g:'约 15min'},
+     {t:'12:00–14:00',a:'Brienz 布里恩茨',n:'瑞士木雕之乡，湖水呈奶蓝色；Brunngasse 老街与蒸汽小火车',g:'免费'},
+     {t:'15:00–16:00',a:'Lungern',n:'湖后一座教堂尖顶，明信片般的构图',g:'约 35min'},
+     {t:'17:30',a:'返回 Spiez',n:'结束自驾日',g:''}],
+ book:'<p><span class="k">门票</span>景点以免费户外为主，停车、游船、餐厅另计</p><p><span class="k">蒸汽小火车</span>Brienz → Planalp CHF33（半价卡）· → Rothorn CHF48</p><p><a class="bk" href="https://shop.brienz-rothorn-bahn.ch/en/ticket-with-seat-guarantee" target="_blank" rel="noopener">Brienz Rothorn 保位订票 ↗</a></p>'},
+
+{n:9,r:'ch',date:'Sat 12 Sep',city:'Spiez → Zermatt',title:'还车，换成火车进山',
+ stay:'Zermatt Airbnb',addr:'Steinmattstrasse 56, Zermatt, Valais 3920, Switzerland',
+ lede:'把车还回 Interlaken，转火车经菲斯普进采尔马特。傍晚留给小镇和蓝调时刻。',
+ chips:['住 <b>Zermatt Airbnb</b>','🚗 还车 + 🚆 约 2–3h','节奏 <b>轻松</b>'],
+ tl:[{t:'上午',a:'Spiez → Interlaken 还车',n:'预留验车时间',g:'约 25min'},
+     {t:'中午',a:'Interlaken → Zermatt',n:'经 Visp 换乘窄轨列车进山谷',g:'约 2–3h'},
+     {t:'下午',a:'入住 Zermatt',n:'Steinmattstrasse 56',g:'步行 / 电动车'},
+     {t:'傍晚',a:'Zermatt 老城区',n:'全镇禁燃油车；老谷仓区 Hinterdorf 值得绕一圈',g:'免费'}],
+ path:'Interlaken West <i>(BLS RE9)</i> Spiez <i>(SBB IC6)</i> Visp <i>(MGB R42)</i> Zermatt <i>850m</i> Airbnb <i>· 约 CHF85（半价卡 5 折）</i>',
+ note:'<p><span class="k">拍照</span>蓝调时刻机位别搜 “Matterhorn Viewpoint”，直接用坐标 <b>46.02558, 7.75621</b>（小镇东北角，路名 Mürini）。</p><p><span class="k">小镇</span>纪念品店、小教堂、Zermatt Museum（瑞士通票免费，讲当地生活史与攀登马特洪峰的记录）；滑翔伞降落场很值得站着看一会儿。</p><p><span class="k">弹性</span>傍晚能不能看到马特洪峰全看云量，别排太满。</p>'},
+
+{n:10,r:'ch',date:'Sun 13 Sep',city:'Zermatt',title:'Gornergrat 与倒影湖',
+ stay:'Zermatt Airbnb',addr:'Steinmattstrasse 56, Zermatt, Valais 3920, Switzerland',
+ lede:'赶首班齿轨上山，云还没聚起来的时候把马特洪峰和冰川一次看完，回程分段下车。',
+ chips:['住 <b>Zermatt Airbnb</b>','🚞 齿轨火车','节奏 <b>轻松</b>'],
+ tl:[{t:'首班–09:00',a:'Zermatt → Gornergrat',n:'3089m 的观景台，晴天能一次看到二十多座四千米峰',g:'往返 CHF132'},
+     {t:'09:00–11:00',a:'Rotenboden 下车 → Riffelsee',n:'离湖最近的一站，无风时马特洪峰完整倒映在水面',g:'分段下车'},
+     {t:'11:00–12:00',a:'Gornergrat 观景台',n:'脚下就是瑞士第二长的戈尔内冰川',g:'山顶停留'},
+     {t:'12:30–13:30',a:'Riffelberg',n:'山间餐厅聚集地，红色石头小教堂',g:''},
+     {t:'14:00–14:30',a:'Riffelalp（可选）',n:'欧洲海拔最高的电车线就在这一段',g:''},
+     {t:'下午',a:'返回 Zermatt',n:'或续走五湖徒步 / 冰川天堂',g:'弹性'}],
+ path:'齿轨站序：Findelbach <i>–</i> Riffelalp <i>–</i> Riffelberg <i>–</i> Rotenboden <i>–</i> Gornergrat（顶）',
+ book:'<p><span class="k">车票</span>Zermatt ⇄ Gornergrat 往返约 CHF132，半价卡 5 折</p><p><a class="bk" href="https://www.gornergrat.ch/en/products/ticket" target="_blank" rel="noopener">Gornergrat Railway 官网订票 ↗</a></p>',
+ note:'<p><span class="k">能见度</span>出发前查采尔马特 webcam。山顶全是雾就调整行程，别白花钱。</p><p><span class="k">穿衣</span>山顶 3000 米以上，夏天气温常常只有个位数。</p><p><span class="k">车票规则</span>往返票沿途各站只能进站、出站各一次，同区间（如 Rotenboden ⇄ Riffelberg）不能来回重复搭。</p><p><span class="k">推荐玩法</span>Zermatt →（40min）Rotenboden → 徒步至 Riffelberg（约 1.5h）→ Gornergrat → 坐火车下山</p>',
+ food:'<p><span class="k">午</span>Glacier Alpine Kitchen（Gornergrat）/ Restaurant Alphitta（Riffelalp）</p><p><span class="k">晚</span>Marlò Ristorante Pizzeria by Vieux-Valais / Grampi\'s Bar & Restaurant</p>'},
+
+{n:11,r:'it',date:'Mon 14 Sep',city:'Zermatt → Milan',title:'翻过阿尔卑斯，进意大利',
+ stay:'Ostello Bello Grande',addr:'Via Roberto Lepetit 33, Stazione Centrale, Milan, Italy, 20124',
+ lede:'跨境五小时，傍晚就在米兰街上。今晚只看大教堂的灯，正餐留到明天。',
+ chips:['住 <b>Ostello Bello Grande</b>','🚆 火车约 5h','节奏 <b>轻松</b>'],
+ tl:[{t:'上午',a:'Zermatt → Brig → Milan',n:'出发前查施工与改点安排',g:'约 5h'},
+     {t:'下午',a:'入住酒店',n:'中央车站附近，步行约 250m',g:''},
+     {t:'傍晚',a:'和平之门 / 唐人街',n:'拿破仑时期的凯旋门；视抵达时间取舍',g:'地铁'},
+     {t:'傍晚',a:'埃马努埃莱二世拱廊',n:'1877 年的玻璃穹顶商场，号称全球最美购物中心',g:'免费'},
+     {t:'晚上',a:'Duomo 外观',n:'夜间打灯的白色大理石立面',g:'外观免费'}],
+ path:'Zermatt <i>(2h06)</i> Domodossola CHF58.40（半价卡 5 折）<i>(1h40)</i> Milano Centrale €11.05<br>市内：酒店 <i>(M) 30min</i> 唐人街 <i>1km</i> 和平之门 <i>(M) 21min</i> Duomo <i>110m</i> 拱廊 <i>(M) 11min</i> 酒店 <i>· 地铁约 €6.60</i>',
+ book:'<p><span class="k">购票</span>Domodossola → Milano 段在 <a href="https://www.lefrecce.it/Channels.Website.WEB/#/" target="_blank" rel="noopener">lefrecce.it</a> 买；不同班次时长差很多，挑车次时注意。</p>',
+ note:'<p>今天只看 Duomo 外观，正式参观留到 Day 12。</p>',
+ food:'<p><span class="k">晚</span>米兰唐人街</p>'},
+
+{n:12,r:'it',date:'Tue 15 Sep',city:'Milan → Venice',title:'米兰半日，傍晚到水城',
+ stay:'Anda Venice',addr:'Via Ortigara 10, Mestre, Venice, Italy, 30171',
+ lede:'寄了行李就去大教堂，屋顶按票种自己选。下午高铁两小时，晚饭在 Mestre 解决。',
+ chips:['住 <b>Anda Venice</b>','🚄 Frecciarossa 约 2h17m','节奏 <b>充实</b>'],
+ tl:[{t:'08:30',a:'寄存行李',n:'Milano Centrale 或酒店寄存（更省）',g:'预留取件时间'},
+     {t:'09:00–11:00',a:'Duomo di Milano',n:'盖了六百年才完工，屋顶可以走上去在尖塔之间穿行',g:'€15–26'},
+     {t:'11:00–12:00',a:'埃马努埃莱二世拱廊',n:'玻璃穹顶下的马赛克地面',g:'免费'},
+     {t:'12:30–14:00',a:'斯福尔扎城堡',n:'米兰公爵的堡垒，米开朗基罗未完成的最后一件雕塑在馆内',g:'外观免费 / €5'},
+     {t:'下午',a:'Milan → Venice Mestre',n:'高速列车',g:'约 2h17m｜€45'},
+     {t:'晚上',a:'入住 Anda Venice',n:'Mestre 晚餐，步行约 210m',g:''}],
+ path:'Milano Centrale <i>(M) 15min</i> 米兰大教堂 <i>110m</i> 拱廊 <i>(M) 7min / 步行 1km</i> 斯福尔扎城堡 <i>(M) 16min</i> Milano Centrale <i>· 地铁约 €6.60</i><br>Milano Centrale <i>(Trenitalia EC 141)</i> Venezia Mestre <i>€45</i>',
+ book:'<p><span class="k">大教堂</span>不同区域的组合票价格不同，买之前确认是否含屋顶。</p><p><span class="k">免费</span>长廊与城堡外部，博物馆另收费。</p>',
+ food:'<p><span class="k">早</span>Piazza del Duomo 21 · Galleria Iginio Massari（大名鼎鼎的奶油包，罗马也有分店）</p><p><span class="k">午</span>Osteria Papà Nicola（中央车站附近）</p><p><span class="k">晚</span>Ristorante Cinese Delizie 小食堂 / Azzurra（酒店周边选择很多，或去 Mestre 中心）</p>'},
+
+{n:13,r:'it',date:'Wed 16 Sep',city:'Venice 威尼斯',title:'主岛一日，从桥走到桥',
+ stay:'Anda Venice',addr:'Via Ortigara 10, Mestre, Venice, Italy, 30171',
+ lede:'早班车进岛，一路桥、书店、教堂串成一条线，傍晚在最新的那座桥收尾。',
+ chips:['住 <b>Anda Venice</b>','🚆 火车 + 🛥 水上巴士 + 步行','节奏 <b>充实</b>'],
+ tl:[{t:'早上',a:'Mestre → Venezia Santa Lucia',n:'早点进岛，人最少',g:'火车'},
+     {t:'上午',a:'赤足桥 Ponte degli Scalzi',n:'出站第一座跨大运河的石桥',g:'免费'},
+     {t:'上午',a:'里亚托桥 Ponte di Rialto',n:'运河上最老的桥，桥身两侧是商铺，桥下是市场',g:'免费'},
+     {t:'中午',a:'沉水书店 Libreria Acqua Alta',n:'书堆在贡多拉和浴缸里防涨潮，后院有本书砌的台阶',g:'免费'},
+     {t:'中午',a:'圣马可大教堂 Basilica di San Marco',n:'拜占庭风格，内部金色马赛克穹顶',g:'按入内项目购票'},
+     {t:'下午',a:'总督宫 + 叹息桥 Doge\'s Palace',n:'共和国的权力中心，叹息桥通往旧监狱',g:'需购票'},
+     {t:'下午',a:'学院桥 Ponte dell\'Accademia',n:'木桥，看大运河最上镜的一段',g:'免费'},
+     {t:'下午',a:'贡多拉体验',n:'官方定价按船算，约 30 分钟，人多分摊比较划算',g:'现场议价前先查官价'},
+     {t:'下午',a:'弗拉里教堂 Basilica dei Frari',n:'方济各会大教堂，提香的祭坛画就挂在主坛',g:'需购票'},
+     {t:'傍晚',a:'宪法桥 Ponte della Costituzione',n:'大运河上最新的一座，回车站顺路',g:'免费'}],
+ note:'<p>住 Mestre 早出晚归最划算，不用挤岛上的住宿价。</p><p>原档这十个点没有固定时间，上面的时段是按顺序建议的，实际可以随人流调整。</p><p>教堂类景点有着装要求，遮肩遮膝。</p>',
+ food:'<p><span class="k">午</span>Trattoria Bandierette / Dal Moro\'s Fresh Pasta To Go</p><p><span class="k">甜品</span>Suso / I Tre Mercanti</p>'},
+
+{n:14,r:'it',date:'Thu 17 Sep',city:'Venice → Florence',title:'落地就走完老城中轴',
+ stay:'Hotel Angelica',addr:'Via Fiume 11, Historical Center, Florence, Italy, 50123',
+ lede:'中午到佛罗伦萨，下午一路从大教堂走到老桥，日落前爬上米开朗基罗广场。',
+ chips:['住 <b>Hotel Angelica</b>','🚄 高速列车约 2h','节奏 <b>充实</b>'],
+ tl:[{t:'上午',a:'Venice → Florence',n:'Italo / Frecciarossa',g:'约 2h｜€55'},
+     {t:'中午',a:'入住 / 寄存行李',n:'酒店离车站 400m',g:'步行'},
+     {t:'13:00–14:30',a:'圣母百花大教堂',n:'布鲁内莱斯基的红色八角穹顶，当年没人知道怎么盖',g:'主体免费'},
+     {t:'14:45–16:30',a:'共和广场 → 领主广场 → 老桥',n:'老桥两侧全是金饰店，从中世纪就在做这门生意',g:'免费'},
+     {t:'17:30–19:30',a:'米开朗基罗广场',n:'全城最好的日落位，整片红瓦屋顶尽收眼底',g:'免费'},
+     {t:'晚上',a:'中央市场晚餐',n:'离酒店步行 5 分钟',g:'步行'}],
+ path:'酒店 <i>800m</i> 圣母百花大教堂 <i>290m</i> 共和广场 <i>280m</i> 领主广场 <i>220m</i> 老桥 <i>1.4km</i> 米开朗基罗广场 <i>2.5km</i> 中央市场 <i>400m</i> 酒店',
+ note:'<p>日落前 60–90 分钟上米开朗基罗广场，光最好、位置还占得到。</p>',
+ food:'<p><span class="k">早</span>威尼斯解决</p><p><span class="k">午</span>Caffè Gilli（奶油包）</p><p><span class="k">晚</span>中央市场</p>'},
+
+{n:15,r:'it',date:'Fri 18 Sep',city:'Florence 佛罗伦萨',title:'文艺复兴一整天',
+ stay:'Hotel Angelica',addr:'Via Fiume 11, Historical Center, Florence, Italy, 50123',
+ lede:'上午《大卫》，下午皮蒂宫与波波里花园。中间那顿午餐是防止看展看到麻木的关键。',
+ chips:['住 <b>Hotel Angelica</b>','🚶 全日步行','节奏 <b>充实</b>'],
+ tl:[{t:'10:30–13:00',a:'学院美术馆',n:'米开朗基罗的《大卫》原作就在这里，走廊两侧是未完成的囚徒像',g:'€16 预约'},
+     {t:'13:00–14:00',a:'午餐 / 休息',n:'避免美术馆疲劳',g:''},
+     {t:'14:30–16:30',a:'Pitti Palace 皮蒂宫',n:'美第奇家族后期的住所，一整栋的收藏',g:'€10'},
+     {t:'16:30–18:00',a:'Boboli Gardens 波波里花园',n:'意式园林的原型，后来的凡尔赛都参考它',g:'€16'},
+     {t:'晚上',a:'老桥',n:'晚餐 Il Recettario',g:''}],
+ path:'学院美术馆 <i>1.6km</i> Pitti Palace <i>900m</i> Boboli Gardens <i>850m</i> 老桥 <i>1.2km</i> 酒店',
+ note:'<p>波波里花园可以换成 Museo Nazionale del Bargello 国立博物馆。</p>',
+ food:'<p><span class="k">早</span>SandwiChic（4.7 星）</p><p><span class="k">甜</span>Gelateria Della Passera（皮蒂宫 210m）</p><p><span class="k">晚</span>Il Recettario（老桥）</p>'},
+
+{n:16,r:'it',date:'Sat 19 Sep',city:'Florence → Rome',title:'一下午集齐罗马的广场',
+ stay:'Rome Airbnb',addr:'Via della Meloria 37, Rome, Lazio 00136, Italy',
+ lede:'早班车到罗马放好行李，许愿池、万神殿、纳沃纳一路串到西班牙广场，顺便把手信买了。',
+ chips:['住 <b>Rome Airbnb</b>','🚄 高速列车约 1.5h + 🚇','节奏 <b>充实</b>'],
+ tl:[{t:'08:00–10:30',a:'Florence → Rome',n:'建议早班直达',g:'约 2.5h'},
+     {t:'10:30–11:00',a:'寄存 / 入住',n:'Via della Meloria',g:'预留 0.5h'},
+     {t:'11:30–13:00',a:'午餐',n:'',g:''},
+     {t:'13:30–14:00',a:'特雷维喷泉 Trevi Fountain',n:'巴洛克巨型喷泉，背对着往左肩后投币',g:'免费'},
+     {t:'14:00–15:00',a:'圣依纳爵堂',n:'天花板那个穹顶是画出来的错觉，投币 1 欧点亮照明',g:'免费'},
+     {t:'15:00–16:00',a:'万神殿 Pantheon',n:'近两千年的混凝土穹顶，正中开一个天眼采光',g:'€5'},
+     {t:'16:00–17:00',a:'纳沃纳广场 Piazza Navona',n:'建在古罗马赛道上，中央是贝尼尼的四河喷泉',g:'免费'},
+     {t:'17:00–20:00',a:'西班牙广场 / Via Condotti / 鲜花广场',n:'购物与咖啡',g:'免费'}],
+ path:'Florence <i>–</i> Roma Termini <i>–</i> Cipro <i>–</i> Airbnb <i>约 2h · €29.90 + €1.50</i><br>Airbnb <i>(M) 21min</i> 许愿池 <i>5min</i> 圣依纳爵堂 <i>3min</i> 万神殿 <i>5min</i> 纳沃纳广场 <i>17min</i> 西班牙广场 <i>(M) 7min</i> Airbnb <i>· €3.00</i>',
+ book:'<p><span class="k">门票</span>万神殿 €5；许愿池、纳沃纳、西班牙广场免费。</p><p><span class="k">手信 · 鲜花广场</span>意面 · 香料 · 辣椒调味料 · 橄榄油 · 蜂蜜 · 饼干 · 巧克力 · 奶酪 · 食品礼盒。市场早上到下午前最好，别晚上才去。</p><p><span class="k">手信 · 纳沃纳附近</span>L\'Artigianato（罗马纪念品、小型艺术品、手工摆件）· Murano Max（玻璃摆件与饰品）</p><p><span class="k">手信 · Via del Corso</span>1.5km 购物街：衣服、包、鞋、意大利品牌</p><p><span class="k">奶酪</span>Cacio della Campagna Romana（Pecorino Romano 等）</p>',
+ food:'<p><span class="k">午</span>Romanè（170m）</p><p><span class="k">晚</span>西班牙广场一带</p>'},
+
+{n:17,r:'it',date:'Sun 20 Sep',city:'Rome 罗马',title:'古罗马核心区 + Shopping',
+ stay:'Rome Airbnb',addr:'Via della Meloria 37, Rome, Lazio 00136, Italy',
+ lede:'一张票走完斗兽场、帕拉蒂尼山和古罗马广场，傍晚回西班牙广场收尾。',
+ chips:['住 <b>Rome Airbnb</b>','🚶 步行 + 🚇 地铁','节奏 <b>充实</b>'],
+ tl:[{t:'10:00–13:00',a:'斗兽场 Colosseum',n:'能装五万人的角斗场，地下机关层现在也开放',g:'€18 预约'},
+     {t:'13:00–15:00',a:'帕拉蒂尼山 + 古罗马广场',n:'罗马建城的那座山，皇宫遗址与共和时期的市中心',g:'同票'},
+     {t:'15:00–16:00',a:'午餐',n:'',g:''},
+     {t:'16:00–17:30',a:'威尼斯广场',n:'白色大理石的祖国祭坛，罗马人叫它“打字机”',g:'免费'},
+     {t:'18:00–20:30',a:'西班牙广场',n:'购物：L\'Erbolario 蕾莉欧专卖',g:'免费'}],
+ path:'Rome Airbnb <i>(M) 30min</i> 斗兽场 <i>500m</i> 帕拉蒂尼山 <i>180m</i> 威尼斯广场 <i>550m</i> 圣依纳爵堂 <i>1.4km</i> 西班牙广场 <i>(M) 7min</i> Airbnb',
+ book:'<p><span class="k">斗兽场</span>基础票 €18，含古罗马广场与帕拉蒂尼山的对应入场权限。</p><p><span class="k">祖国祭坛</span>外部免费，观景电梯另收费。</p>',
+ food:'<p><span class="k">午</span>Ristoro Della Salute（斗兽场旁）</p><p><span class="k">晚</span>Jiari 中餐厅（西班牙广场）</p>'},
+
+{n:18,r:'it',date:'Mon 21 Sep',city:'Vatican 梵蒂冈',title:'梵蒂冈完整日',
+ stay:'Rome Airbnb',addr:'Via della Meloria 37, Rome, Lazio 00136, Italy',
+ lede:'上午圣彼得，中午圣天使堡俯瞰台伯河，傍晚进博物馆，最后一站是西斯廷礼拜堂。',
+ chips:['住 <b>Rome Airbnb</b>','🚇 地铁 + 步行','节奏 <b>充实</b>'],
+ tl:[{t:'10:00–11:30',a:'圣彼得大教堂',n:'世界最大的天主教堂，米开朗基罗设计的穹顶；先排安检',g:'免费｜穹顶另收费'},
+     {t:'11:30–12:00',a:'圣彼得广场',n:'贝尼尼的椭圆柱廊，站在焦点石上四排柱子会重叠成一排',g:'免费'},
+     {t:'13:00–15:00',a:'圣天使城堡 + 午餐',n:'哈德良的陵墓改成教皇避难所，顶层俯瞰台伯河',g:'€18'},
+     {t:'16:30–19:30',a:'Vatican Museums 梵蒂冈博物馆',n:'一路穿过挂毯厅、地图廊、拉斐尔房间',g:'€25 在线'},
+     {t:'19:30–20:00',a:'西斯廷礼拜堂',n:'米开朗基罗的天顶画与《最后的审判》，馆内禁止拍照',g:'同票'}],
+ path:'Rome Airbnb <i>1.6km</i> 圣彼得大教堂 <i>180m</i> 圣彼得广场 <i>950m</i> 圣天使城堡 <i>1.6km</i> 梵蒂冈博物馆与西斯廷礼拜堂 <i>650m</i> Airbnb',
+ book:'<p><span class="k">博物馆</span>€20 现场，官方在线预约加 €5（20:00 闭馆）。</p><p><span class="k">大教堂</span>主体免费，登穹顶另收费（原档两处标价不一致，€8–10 与 €44，现场以官方公告为准）。</p>',
+ food:'<p><span class="k">早</span>Spaghetti（去圣彼得的路上，4.5 星，€10–20）· Old Bridge Gelateria（离博物馆 350m）</p><p><span class="k">晚</span>Tonnarello San Pietro（4.8 星，€20–30）</p>'},
+
+{n:19,r:'it',date:'Tue 22 Sep',city:'Rome → Singapore',title:'返程',
+ stay:'—',addr:'',
+ lede:'早上离开住处，FCO 值机退税，中午起飞，第二天清晨回到新加坡。',
+ chips:['住 <b>—</b>','✈ 机场快线 / 预订接送','节奏 <b>轻松</b>'],
+ tl:[{t:'07:30',a:'离开住宿',n:'国际航班预留充足时间',g:'视接送'},
+     {t:'08:30',a:'抵达 FCO Terminal 3',n:'值机、退税、安检',g:'建议提早 3h'},
+     {t:'11:40',a:'罗马飞新加坡',n:'结束欧洲行',g:'约 13h'},
+     {t:'翌日 06:00',a:'抵达新加坡',n:'以机票为准',g:''}],
+ path:'Via della Meloria <i>→ FCO 约 1h</i> · Bus + Bus（€1.5 + €6）/ Metro + Trenitalia（€1.5 + €14）/ Metro + Bus',
+ note:'<p>机场巴士 = Terravision。</p><p>退税单在最后一个欧盟离境点办，也就是 FCO；出发前把单据和发票收在同一个袋子里。</p>'}
+];
+
+/* ── 吃什么：主食 + 甜品，按城市 ── */
+const EATS=[
+ {r:'fr',city:'Paris 巴黎',
+  meals:[
+   {n:'Bouillon Chartier',p:'€20–25',d:'1896 年的平价食堂，高天花板与老铜衣帽架。不接受预约，排队走得快。离歌剧院、老佛爷步行 10 分钟。'},
+   {n:'Bouillon Pigalle',p:'€20',d:'Chartier 的现代版，就在蒙马特山脚。法式家常菜价格低得不像巴黎。'},
+   {n:'Le Comptoir du Relais',p:'€35–50',d:'Odéon 路口的小酒馆，拉丁区和奥赛之间顺路。午市不用订位比较容易进。'},
+   {n:'L\'As du Fallafel',p:'€10–12',d:'玛黑区犹太街上的法拉费，站着吃或外带，几乎全年在排队。'},
+   {n:'Les Cocottes',p:'€30–40',d:'铁塔区，Christian Constant 的小锅料理。行程 Day 4 已列。'}
+  ],
+  sweets:[
+   {n:'La Maison d\'Isabelle',p:'€2–4',d:'2018 年巴黎可颂冠军，就在圣母院附近，Day 2 顺路。'},
+   {n:'Boulangerie Lorette',p:'€3–6',d:'2026 大巴黎甜点大赛冠军。'},
+   {n:'Angelina',p:'€20–30',d:'杜乐丽花园旁的老茶室，非洲热巧克力浓到要用勺子，Mont-Blanc 栗子蛋糕是招牌。Day 3 顺路。'},
+   {n:'La Pistacherie',p:'€6–9',d:'开心果可丽饼与可颂，开心果控必去。'},
+   {n:'Bachir',p:'€5–8',d:'黎巴嫩式冰淇淋，开心果口味最出名。'},
+   {n:'La Crème de Paris',p:'€6–9',d:'可丽饼，就在圣母院对面。'},
+   {n:'Miyabi Matcha',p:'€7–10',d:'抹茶可丽饼，2 rue Joseph Sansboeuf 75008。'}
+  ]},
+
+ {r:'it',city:'Milan 米兰',
+  meals:[
+   {n:'Luini Panzerotti',p:'€3–5',d:'大教堂后面 50 米，1949 年就在卖的炸口袋披萨。站着吃，五分钟解决一餐。'},
+   {n:'Trattoria Milanese',p:'€30–45',d:'米兰炸牛排 cotoletta 和黄澄澄的番红花烩饭，本地老馆子。'},
+   {n:'Peck',p:'€15–40',d:'大教堂旁的高级食品店，楼上有餐厅，楼下是买手信的好地方。'},
+   {n:'Osteria Papà Nicola',p:'€20–30',d:'中央车站附近，转车或寄完行李顺手一顿。行程 Day 12 已列。'}
+  ],
+  sweets:[
+   {n:'Galleria Iginio Massari',p:'€8–15',d:'拱廊里的甜点店，奶油包是招牌，罗马也有分店。行程 Day 12 已列。'}
+  ]},
+
+ {r:'it',city:'Venice 威尼斯',
+  meals:[
+   {n:'Trattoria Bandierette',p:'€25–35',d:'离主街稍远的本地小馆，海鲜意面做得扎实。'},
+   {n:'Dal Moro\'s Fresh Pasta To Go',p:'€8–12',d:'现煮意面装盒带走，边走边吃，适合塞在步行行程中间。'}
+  ],
+  sweets:[
+   {n:'Suso',p:'€3–5',d:'里亚托桥附近的 gelato，位置好找。'},
+   {n:'I Tre Mercanti',p:'€5–8',d:'提拉米苏现做现夹，可以挑口味。'}
+  ]},
+
+ {r:'it',city:'Florence 佛罗伦萨',
+  meals:[
+   {n:'Trattoria Sostanza',p:'€35–45',d:'1869 年开业，黄油鸡和洋蓟蛋饼是必点。只收现金，一定要订位。'},
+   {n:'All\'Antico Vinaio',p:'€8–10',d:'全城最出名的三明治，面包夹到关不上。老桥与领主广场之间，队很长但走得快。'},
+   {n:'Trattoria Mario',p:'€20–25',d:'中央市场旁，只做午餐，跟陌生人拼桌。丁骨牛排的平价版本。'},
+   {n:'Mercato Centrale 中央市场',p:'€10–20',d:'二楼是美食广场，各摊各点凑一桌。离酒店 5 分钟，行程 Day 14 已列。'},
+   {n:'Il Santo Bevitore',p:'€35–45',d:'Oltrarno 河对岸，皮蒂宫走过去很近，托斯卡纳菜做得细致。'},
+   {n:'SandwiChic',p:'€8–12',d:'评分很高的三明治店，当早餐刚好。行程 Day 15 已列。'}
+  ],
+  sweets:[
+   {n:'La Gelatiera',p:'€3–5',d:'本地公认最好吃的 gelato 之一。'},
+   {n:'Gelateria Della Passera',p:'€3–5',d:'皮蒂宫走过去 210 米，Day 15 顺路。'},
+   {n:'Caffè Gilli',p:'€6–12',d:'共和广场上的老咖啡馆，奶油包与糕点柜很好看。'}
+  ]},
+
+ {r:'it',city:'Rome 罗马',
+  meals:[
+   {n:'Pizzarium Bonci',p:'€8–12',d:'梵蒂冈博物馆附近，按重量卖的切块披萨，饼底发酵得很有嚼劲。Day 18 顺路。'},
+   {n:'Roscioli',p:'€45–60',d:'鲜花广场附近，熟食店兼餐厅，carbonara 常年被列为罗马最好之一。务必订位。'},
+   {n:'Da Enzo al 29',p:'€25–35',d:'Trastevere 巷子里的小馆，罗马四大意面都做得地道。不接受晚上的预约，早点去。'},
+   {n:'Tonnarello',p:'€20–30',d:'份量大、价格实在，圣彼得和 Trastevere 都有店。行程 Day 18 已列。'}
+  ],
+  sweets:[
+   {n:'Giolitti',p:'€3–6',d:'万神殿旁 1900 年开的冰淇淋店，走完万神殿顺手一支。Day 16 顺路。'},
+   {n:'Regoli Pasticceria',p:'€3–6',d:'1916 年的百年甜品店，maritozzo 奶油面包是招牌。'},
+   {n:'Old Bridge Gelateria',p:'€3–5',d:'离梵蒂冈博物馆 350 米，逛完出来正好。Day 18 顺路。'}
+  ]}
+];
+
+/* ── 购物清单 ── */
+const SHOP=[
+ {r:'fr',city:'Paris 巴黎',items:[
+  '<b>药妆</b> — Citypharma（圣日耳曼）价格全城最低：Avène、Bioderma、La Roche-Posay、Nuxe 蜜油。人多，早上去。',
+  '<b>百货退税</b> — 老佛爷 / 春天（Day 2 行程内），退税柜台在馆内，同店累积到门槛比较好办。',
+  '<b>香氛</b> — Fragonard（价格友善）、Diptyque 蜡烛、Officine Universelle Buly 1803（包装很适合送人）。',
+  '<b>食品</b> — 盐之花 Fleur de sel de Guérande、法芙娜巧克力、Maison Fossier 玫瑰饼干、Mariage Frères 茶。',
+  '<b>厨具</b> — E.Dehillerin（卢浮宫附近），专业铜锅与烘焙模具，主厨会去的那家。'
+ ]},
+ {r:'ch',city:'Switzerland 瑞士',items:[
+  '<b>巧克力</b> — Läderach（论块切）、Sprüngli 的 Luxemburgerli、Cailler。超市的 Frey、Ragusa 更便宜，适合大量带。',
+  '<b>瑞士军刀</b> — Victorinox，可以刻字。注意托运不能随身。',
+  '<b>芝士</b> — Gruyère、Emmental 的真空包装版本，超市就有。',
+  '<b>超市货最划算</b> — Coop / Migros：Ricola 润喉糖、Rivella、Aromat 调味粉、Zweifel 薯片。',
+  '<b>户外</b> — Mammut、Scarpa，山区小镇的店常有过季折扣。',
+  '<b>退税注意</b> — 瑞士不在欧盟，瑞士买的东西要在离开瑞士时办退税，不能留到罗马一起办。'
+ ]},
+ {r:'it',city:'Milan 米兰',items:[
+  '<b>时装</b> — Via Montenapoleone 一带的黄金四角，主要是看；真要买去 Serravalle Outlet 或市区的 outlet 店。',
+  '<b>设计</b> — Alessi、Kartell、10 Corso Como 的选品店，意大利设计小物很好带。',
+  '<b>食品</b> — Peck（大教堂旁）：陈年香醋、松露酱、帕玛森。超市 Esselunga 的 Lavazza、Illy、Amaretti 饼干更便宜。'
+ ]},
+ {r:'it',city:'Florence 佛罗伦萨',items:[
+  '<b>皮革</b> — Scuola del Cuoio（圣十字教堂内的皮革学校，品质有保证）；San Lorenzo 市场要杀价，认准 vera pelle 标示。',
+  '<b>金饰</b> — 老桥上的金匠店，从中世纪就在做这门生意。',
+  '<b>香氛</b> — Officina Profumo-Farmaceutica di Santa Maria Novella，1612 年的修道院药房，本身就值得进去看。',
+  '<b>文具</b> — Il Papiro 的大理石纹纸、皮面笔记本。',
+  '<b>食品</b> — Chianti 红酒、托斯卡纳橄榄油、Pecorino Toscano 羊奶酪、Cantucci 杏仁饼。'
+ ]},
+ {r:'it',city:'Rome 罗马',items:[
+  '<b>食品手信</b> — 鲜花广场 Campo de\' Fiori（Day 16 行程内）：意面、香料、橄榄油、蜂蜜、饼干、礼盒。早上到下午前最好。',
+  '<b>食品店</b> — Castroni（Cola di Rienzo，梵蒂冈附近，Day 18 顺路）、Volpetti（Testaccio）。奶酪与火腿可真空包装。',
+  '<b>宗教纪念品</b> — Via della Conciliazione 一带；梵蒂冈邮票必须在梵蒂冈城内寄才盖得到梵蒂冈邮戳。',
+  '<b>药妆</b> — L\'Erbolario（Day 17 行程内）、当地 Farmacia 的护手霜与护肤品。',
+  '<b>购物街</b> — Via del Corso（大众品牌）与 Via Condotti（精品），两条都在 Day 16 行程范围内。'
+ ]}
+];
+
+const T6={fr:'#8A3646',ch:'#3A6053',it:'#B08A47'};
+const pad=n=>String(n).padStart(2,'0');
+const ICON={
+ route:'<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.3"/><path d="M10.7 5.3 6.8 6.8 5.3 10.7l3.9-1.5z"/></svg>',
+ ticket:'<svg viewBox="0 0 16 16"><path d="M2 5.2h12v1.9a1.3 1.3 0 0 0 0 2.6v1.1H2V9.7a1.3 1.3 0 0 0 0-2.6z"/><path d="M9.6 5.6v.9M9.6 7.6v.9M9.6 9.6v.9"/></svg>',
+ note:'<svg viewBox="0 0 16 16"><path d="M8 1.9 9.4 6.4 13.9 8l-4.5 1.6L8 14.1 6.6 9.6 2.1 8l4.5-1.6z"/></svg>',
+ dine:'<svg viewBox="0 0 16 16"><path d="M4.4 2v4.6a1.5 1.5 0 0 0 3 0V2M5.9 6.6V14"/><path d="M11.8 2c-1.1 1-1.6 2.2-1.6 3.6 0 1 .5 1.7 1.6 1.9V14"/></svg>'
+};
+
+/* ── Google 地图链接 ── */
+const GEO={1:'Paris France',2:'Paris France',3:'Paris France',4:'Paris France',5:'Switzerland',
+ 6:'Grindelwald Switzerland',7:'Lauterbrunnen Switzerland',8:'Interlaken Switzerland',
+ 9:'Zermatt Switzerland',10:'Zermatt Switzerland',11:'Milano Italia',12:'Milano Italia',
+ 13:'Venezia Italia',14:'Firenze Italia',15:'Firenze Italia',16:'Roma Italia',
+ 17:'Roma Italia',18:'Roma Italia',19:'Roma Italia'};
+const NOLINK=/^(午餐|晚餐|早餐|午餐\s*\/\s*休息|酒店|住宿|入住|入住酒店|入住\s*\/\s*寄存行李|寄存\s*\/\s*入住|寄存行李|行李|新加坡|罗马飞新加坡|购物|散步|休息)$/;
+const mapsURL=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+function link(label,query){
+  return '<a class="ml" href="'+mapsURL(query)+'" target="_blank" rel="noopener" title="在 Google 地图打开">'+label+'</a>';
+}
+function placeLink(raw,n){
+  let q=raw.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu,'').trim();
+  q=q.split(/\s*[+＋]\s*/)[0].trim();
+  if(q.includes('→')) q=q.split('→').pop().trim();
+  q=q.replace(/^(返回|前往|抵达|离开|入住)\s*/,'').replace(/\s*入住$/,'')
+     .replace(/（[^）]*）|\([^)]*\)/g,'').trim();
+  if(!q||q.length<2||NOLINK.test(q)) return raw;
+  let geo=GEO[n]||'';
+  if(/venice|venezia|mestre/i.test(q)) geo='Venezia Italia';
+  return link(raw,q+' '+geo);
+}
+/* 餐厅段落：把 <span class="k">午</span> 之后的店名逐个变成链接 */
+function linkEateries(html,n){
+  return html.replace(/(<\/span>)([^<]+)/g,(m,sp,txt)=>sp+txt.split(/([\/·])/).map(seg=>{
+    if(seg==='/'||seg==='·') return seg;
+    const lead=(seg.match(/^\s*/)||[''])[0], tail=(seg.match(/\s*$/)||[''])[0], core=seg.trim();
+    if(!core) return seg;
+    const m2=core.match(/^([^（(]+)([（(].*)?$/); if(!m2) return seg;
+    const name=m2[1].trim(), rest=m2[2]||'';
+    if(name.length<2||/解决|自己煮|^超市|^酒店泡面$/.test(name)) return seg;
+    return lead+link(name,name+' '+(GEO[n]||''))+rest+tail;
+  }).join(''));
+}
+
+function dayHTML(d){
+  const pace=(d.chips.find(c=>c.includes('节奏'))||'').replace(/<[^>]+>/g,'').replace('节奏','').trim();
+  const move=(d.chips[1]||'').replace(/<[^>]+>/g,'');
+  const chips=d.chips.map(c=>`<li>${c}</li>`).join('');
+  const tl=d.tl.map(x=>`<li><time>${x.t}</time><div class="what"><b>${placeLink(x.a,d.n)}</b>${x.n?`<span>${x.n}</span>`:''}</div><span class="tag">${x.g||''}</span></li>`).join('');
+  const secs=[];
+  const addrHTML=d.addr?`<p class="addr"><b>住宿</b>${link(d.stay+' — '+d.addr,d.addr)}</p>`:'';
+  if(d.path||d.addr) secs.push([ICON.route,'路线',addrHTML+(d.path?`<div class="path">${d.path}</div>`:'')]);
+  if(d.book) secs.push([ICON.ticket,'订票',d.book]);
+  if(d.note) secs.push([ICON.note,'提醒',d.note]);
+  if(d.food) secs.push([ICON.dine,'吃什么',linkEateries(d.food,d.n)]);
+  const bar=secs.map((s,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-i="${i}">${s[0]}${s[1]}</button>`).join('');
+  const panes=secs.map((s,i)=>`<div class="tabpanel${i===0?' on':''}" role="tabpanel" data-i="${i}">${s[2]}</div>`).join('');
+  return `<article class="day" data-r="${d.r}" data-num="${pad(d.n)}" id="d${d.n}" style="--accent:${T6[d.r]}">
+   <button class="hd" aria-expanded="false" aria-controls="p${d.n}">
+     <span>
+       <span class="top"><span class="numin">${pad(d.n)}</span><span class="dt">${d.date}</span><span class="city">${d.city}</span></span>
+       <h4>${d.title}</h4>
+       <p class="meta">${d.tl.length} 个安排 · ${move}</p>
+     </span>
+     <span class="seal">${pace}</span>
+     <span class="chev" aria-hidden="true"></span>
+   </button>
+   <div class="panel" id="p${d.n}"><div><div class="pad">
+     <p class="lede">${d.lede}</p>
+     <ul class="chips">${chips}</ul>
+     <ol class="tl">${tl}</ol>
+     ${secs.length?`<div class="tabs"><div class="tabbar" role="tablist">${bar}</div>${panes}</div>`:''}
+   </div></div></div></article>`;
+}
+
+const SEG6=[{id:'fr',t:'FRANCE',s:'Day 1 – 5 · 巴黎'},
+            {id:'ch',t:'SWITZERLAND',s:'Day 6 – 10 · 伯尔尼高地 · 采尔马特'},
+            {id:'it',t:'ITALY',s:'Day 11 – 19 · 米兰 · 威尼斯 · 佛罗伦萨 · 罗马'}];
+let html='';
+SEG6.forEach(s=>{
+  html+=`<div class="seg" data-r="${s.id}" style="--accent:${T6[s.id]}"><h3>${s.t}</h3><p>${s.s}</p></div>`;
+  html+=DAYS.filter(d=>d.r===s.id).map(dayHTML).join('');
+});
+document.getElementById('days').innerHTML=html;
+function eatRows(list,city){
+  return '<ul class="eat">'+list.map(x=>
+    `<li><span class="nm">${link(x.n,x.n+' '+city)}</span><span class="pr">${x.p}</span><span class="ds">${x.d}</span></li>`
+  ).join('')+'</ul>';
+}
+document.getElementById('eat').innerHTML=EATS.map((c,i)=>{
+  const short=c.city.split(' ')[0];
+  const meals=c.meals&&c.meals.length?`<p class="grp">主食餐厅</p>${eatRows(c.meals,short)}`:'';
+  const sweets=c.sweets&&c.sweets.length?`<p class="grp">甜品小吃</p>${eatRows(c.sweets,short)}`:'';
+  const meta=[c.meals?c.meals.length+' 家餐厅':'',c.sweets?c.sweets.length+' 家甜点':''].filter(Boolean).join(' · ');
+  return `<div class="ec" style="--accent:${T6[c.r]}">
+    <button class="ehd" aria-expanded="false" aria-controls="e${i}">
+      <span><h4>${c.city}</h4><p class="emeta">${meta}</p></span>
+      <span class="chev" aria-hidden="true"></span>
+    </button>
+    <div class="epanel" id="e${i}"><div><div class="epad">${meals}${sweets}</div></div></div>
+  </div>`;
+}).join('');
+
+document.querySelectorAll('.ehd').forEach(hd=>{
+  hd.addEventListener('click',()=>{
+    const c=hd.closest('.ec'), open=!c.classList.contains('open');
+    c.classList.toggle('open',open); hd.setAttribute('aria-expanded',open);
+  });
+});
+
+document.getElementById('shop').innerHTML=SHOP.map(c=>{
+  const rows=c.items.map(x=>`<li>${x}</li>`).join('');
+  return `<div class="cty" style="--accent:${T6[c.r]}"><h4>${c.city}</h4><div class="shop"><ul>${rows}</ul></div></div>`;
+}).join('');
+
+document.querySelectorAll('.day .hd').forEach(hd=>{
+  hd.addEventListener('click',()=>{
+    const c=hd.closest('.day'), open=!c.classList.contains('open');
+    c.classList.toggle('open',open); hd.setAttribute('aria-expanded',open);
+    if(open) setTimeout(()=>{const r=c.getBoundingClientRect(); if(r.top<58) window.scrollBy({top:r.top-72,behavior:'smooth'})},400);
+    syncToggle();
+  });
+});
+document.querySelectorAll('.tabs').forEach(box=>{
+  box.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(!b)return;
+    box.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));
+    box.querySelectorAll('.tabpanel').forEach(p=>p.classList.toggle('on',p.dataset.i===b.dataset.i));});
+});
+document.querySelectorAll('.pill[data-filter]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.pill[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b===btn));
+    document.querySelectorAll('.day').forEach(el=>{el.classList.toggle('hide',f!=='all'&&el.dataset.r!==f);el.classList.add('in')});
+    document.querySelectorAll('.seg').forEach(el=>el.style.display=(f!=='all'&&el.dataset.r!==f)?'none':'');
+    window.scrollTo({top:document.getElementById('days').offsetTop-72,behavior:'smooth'});
+  });
+});
+const tg=document.getElementById('toggleAll');
+const vis=()=>[...document.querySelectorAll('.day')].filter(d=>!d.classList.contains('hide'));
+function syncToggle(){const v=vis(),all=v.length&&v.every(d=>d.classList.contains('open'));
+  tg.setAttribute('aria-pressed',all); tg.textContent=all?'收起全部':'展开全部';}
+tg.addEventListener('click',()=>{const open=tg.getAttribute('aria-pressed')!=='true';
+  vis().forEach(d=>{d.classList.toggle('open',open);d.querySelector('.hd').setAttribute('aria-expanded',open)}); syncToggle();});
+
+/* reveal */
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -30px 0px'});
+  document.querySelectorAll('.day').forEach(el=>io.observe(el));
+}else{document.querySelectorAll('.day').forEach(el=>el.classList.add('in'))}
+
+if(location.hash){const t=document.querySelector(location.hash);
+  if(t&&t.classList.contains('day')){t.classList.add('open','in');t.querySelector('.hd').setAttribute('aria-expanded',true);
+   setTimeout(()=>t.scrollIntoView({behavior:'smooth',block:'start'}),140);syncToggle();}}
+</script>
+</body>
+</html>
